@@ -1,2 +1,8 @@
 # nextjs-article-management
-Fokus pada teknologi yang dipakai (Next.js).
+
+Teknologi yang digunakan
+a) Next JS (app router, SSR dan CSR)
+b) Styling: Tailwind CSS (+ Shadcn/ui preferred).
+c) Fetching API: axios
+d) Icon: Lucide
+e) Form validation: Zod + React Hook Form
