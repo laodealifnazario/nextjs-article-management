@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# nextjs-article-management
+
+Teknologi yang digunakan
+
+a) Next JS (app router, SSR dan CSR)
+
+b) Styling: Tailwind CSS (+ Shadcn/ui preferred).
+
+c) Fetching API: axios
+
+d) Icon: Lucide
+
+e) Form validation: Zod + React Hook Form
+>>>>>>> 16ba6ba31611b6001e5a0b901843e2aacd8e9106
